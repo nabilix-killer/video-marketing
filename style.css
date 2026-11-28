@@ -48,3 +48,7 @@
 @media(max-width:760px){.example-unavailable{font-size:9px}}
 
 .social-example.is-instagram .example-media{aspect-ratio:9/16;max-height:300px}
+
+/* Planning walkthrough cards placed after the jacket case study. */
+.planning-grid{padding:2px 0 14px}.planning-card{padding:0}.planning-card-head{display:flex;align-items:center;gap:10px;min-height:46px;padding:7px 11px}.planning-card .method-body{height:100%;min-height:78px}.planning-panel .transfer-insight{margin-top:2px}
+@media(max-width:760px){.planning-card .method-body{min-height:0}}
